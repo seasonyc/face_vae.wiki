@@ -1,1 +1,1 @@
-Welcome to the Spatial-Z-VAE wiki!
+Welcome to the Spatial-Z-VAE wiki! Please read [Break a myth of VAE](https://github.com/seasonyc/Spatial-Z-VAE/wiki/Break-a-myth-of-VAE) and [Related work](https://github.com/seasonyc/Spatial-Z-VAE/wiki/Related-work)
