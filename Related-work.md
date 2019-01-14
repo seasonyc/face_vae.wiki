@@ -14,7 +14,7 @@ In this project, Spatial Z is not the purpose but the means in order to provide 
 * [Feature Map Variational Auto-Encoders](https://openreview.net/forum?id=Hy_o3x-0b)
 * The comments of above reviews also mentioned [Improving Variational Inference with Inverse Autoregressive Flow](https://arxiv.org/abs/1606.04934)
 
-The implementation is not inspired by them too, but I noticed them existed.
+The implementation is not inspired by them too, but I noticed them existed before I finished this project.
 
 I am not sure if VAE is a hopeful idea than GAN, but the idea of latent vector manipulation is interesting, so I tried this project.
 
