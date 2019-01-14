@@ -5,7 +5,7 @@ This project is not inspired by:
 
 although they are prior to this project.
 
-However, the implementation of the network, training and perceptual loss is inspired by [DFC-VAE](https://arxiv.org/abs/1610.00291v1), the implementation of the perceptual loss is inspired by [facenet VAE](https://github.com/davidsandberg/facenet/wiki/Variational-autoencoder), the implementation of the network is inspired by [StarGAN](https://arxiv.org/abs/1711.09020)(Hope nobody feels I copy StarGAN's idea because it obviously much better than this project:) ).
+However, the implementation of the network, training and perceptual loss is inspired by [DFC-VAE](https://arxiv.org/abs/1610.00291v1), the implementation of the perceptual loss is inspired by [facenet VAE](https://github.com/davidsandberg/facenet/wiki/Variational-autoencoder), the implementation of the network is inspired by [StarGAN](https://arxiv.org/abs/1711.09020).
 
 The code structure of spatial_z_vae.py is inspired by Martin [Krasser's dfc-vae code](https://github.com/krasserm/bayesian-machine-learning/blob/master/variational_autoencoder_dfc.ipynb).
 
